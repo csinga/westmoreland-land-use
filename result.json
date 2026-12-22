@@ -1,0 +1,23 @@
+{
+  "west": {
+    "area_ha": 0.27,
+    "developed_pct": 66.67,
+    "impervious_ha": 0.1125,
+    "impervious_pct": 41.67,
+    "cover_ha": {
+      "low": 0.09,
+      "high": 0.09,
+      "farm": 0.09
+    }
+  },
+  "east": {
+    "area_ha": 0.27,
+    "developed_pct": 33.33,
+    "impervious_ha": 0.009,
+    "impervious_pct": 3.33,
+    "cover_ha": {
+      "forest": 0.18,
+      "open": 0.09
+    }
+  }
+}

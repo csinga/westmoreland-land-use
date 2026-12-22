@@ -1,0 +1,33 @@
+{
+  "cell_m": 30,
+  "zones": [
+    [
+      "west",
+      "west",
+      "east"
+    ],
+    [
+      "west",
+      "east",
+      "east"
+    ]
+  ],
+  "cover": [
+    [
+      "low",
+      "high",
+      "forest"
+    ],
+    [
+      "farm",
+      "forest",
+      "open"
+    ]
+  ],
+  "weights": {
+    "open": 0.1,
+    "low": 0.35,
+    "medium": 0.65,
+    "high": 0.9
+  }
+}
